@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11415.280 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QRCodeBarcode_Excel", "QRCodeBarcode_Excel\QRCodeBarcode_Excel.csproj", "{1FE0F2F0-7EF9-41C3-BC19-9EB8E7896C76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1FE0F2F0-7EF9-41C3-BC19-9EB8E7896C76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FE0F2F0-7EF9-41C3-BC19-9EB8E7896C76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FE0F2F0-7EF9-41C3-BC19-9EB8E7896C76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FE0F2F0-7EF9-41C3-BC19-9EB8E7896C76}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E09F70C-7EEF-461A-9785-20E438504A92}
+	EndGlobalSection
+EndGlobal
